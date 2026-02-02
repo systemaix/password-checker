@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PassFortress | Security Tool</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<div class="card">
+  <header>
+    <h1><i class="fas fa-lock"></i> PassFortress</h1>
+    <p>Secure Generator & Analyzer</p>
+  </header>
+
+  <div class="section">
+    <div class="result-container">
+      <span id="password-display">CLICK GENERATE</span>
+      <button onclick="copyPass()" id="copy-btn"><i class="fas fa-copy"></i></button>
+    </div>
+    
+    <div class="controls">
+      <label>Length: <span id="len-val">16</span></label>
+      <input type="range" id="length" min="8" max="64" value="16" oninput="generate()">
+      
+      <div class="checkboxes">
+        <label><input type="checkbox" id="inc-upper" checked onchange="generate()"> ABC</label>
+        <label><input type="checkbox" id="inc-num" checked onchange="generate()"> 123</label>
+        <label><input type="checkbox" id="inc-sym" checked onchange="generate()"> #@!</label>
+      </div>
+    </div>
+
+    <button class="action-btn" onclick="generate()"><i class="fas fa-sync-alt"></i> GENERATE NEW</button>
+  </div>
+
+  <hr>
+
+  <div class="section">
+    <label class="sub-label">TEST YOUR PASSWORD</label>
+    <input type="text" id="test-input" placeholder="Type to analyze..." oninput="analyze(this.value)">
+    
+    <div class="meter-bg">
+      <div class="meter-fill" id="meter"></div>
+    </div>
+    
+    <div class="stats">
+      <div class="stat">
+        <small>CRACK TIME</small>
+        <strong id="time-to-crack">0 Seconds</strong>
+      </div>
+      <div class="stat">
+        <small>SCORE</small>
+        <strong id="score">0/100</strong>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
