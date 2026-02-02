@@ -1,0 +1,32 @@
+body { background: #111827; color: white; font-family: 'Segoe UI', sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+.card { background: #1f2937; width: 400px; padding: 30px; border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,0.3); border: 1px solid #374151; }
+
+header { text-align: center; margin-bottom: 25px; }
+header h1 { margin: 0; color: #10b981; font-size: 24px; }
+header p { color: #9ca3af; font-size: 12px; margin-top: 5px; }
+
+.result-container { background: #111; padding: 15px; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; border: 1px solid #374151; font-family: monospace; font-size: 18px; color: #fff; margin-bottom: 20px; }
+#copy-btn { background: none; border: none; color: #6b7280; cursor: pointer; transition: 0.2s; }
+#copy-btn:hover { color: #10b981; }
+
+.controls label { display: block; font-size: 12px; color: #9ca3af; margin-bottom: 5px; font-weight: bold; }
+input[type="range"] { width: 100%; margin-bottom: 15px; cursor: pointer; }
+
+.checkboxes { display: flex; gap: 15px; margin-bottom: 20px; }
+.checkboxes label { display: flex; align-items: center; gap: 5px; cursor: pointer; color: #fff; }
+
+.action-btn { width: 100%; background: #10b981; border: none; padding: 12px; border-radius: 8px; color: #064e3b; font-weight: bold; cursor: pointer; transition: 0.2s; }
+.action-btn:hover { background: #34d399; }
+
+hr { border: 0; height: 1px; background: #374151; margin: 25px 0; }
+
+.sub-label { font-size: 10px; color: #6b7280; letter-spacing: 1px; font-weight: bold; display: block; margin-bottom: 8px; }
+#test-input { width: 100%; background: #111; border: 1px solid #374151; padding: 12px; border-radius: 8px; color: white; margin-bottom: 15px; box-sizing: border-box; }
+#test-input:focus { border-color: #10b981; outline: none; }
+
+.meter-bg { background: #374151; height: 6px; border-radius: 3px; overflow: hidden; margin-bottom: 15px; }
+.meter-fill { height: 100%; width: 0%; background: #ef4444; transition: 0.3s; }
+
+.stats { display: flex; justify-content: space-between; }
+.stat strong { display: block; font-size: 14px; }
+.stat small { font-size: 10px; color: #9ca3af; }
